@@ -1,13 +1,11 @@
 ---
 name: startup-configuration-validation
-description: Validate and finalize application startup configuration from environment variables and other startup-provided inputs before dependent runtime work begins.
+description: Use when designing, implementing, or reviewing application startup and configuration loading.
 ---
 
 # Startup Configuration Validation
 
-Use this skill when an application depends on configuration supplied at process startup and those settings should be validated before dependent runtime work begins.
-
-This skill targets a single-user AI-agent development workflow.
+In this single-user AI-agent workflow, identify the settings the application takes at startup. For those settings, validate and finalize the configuration before starting work that depends on it.
 
 ## Responsibility
 

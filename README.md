@@ -6,7 +6,7 @@ This skill targets a single-user AI-agent development workflow.
 
 ## When to use
 
-Use this skill when an application uses environment variables or other startup-provided configuration and configuration problems should surface during startup.
+Use this skill when designing, implementing, or reviewing application startup and configuration loading. Apply its validation rules to settings supplied at startup.
 
 ## Responsibility
 
