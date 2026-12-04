@@ -7,6 +7,14 @@ description: Use when designing, implementing, or reviewing application startup 
 
 In this single-user AI-agent workflow, identify the settings the application takes at startup. For those settings, validate and finalize the configuration before starting work that depends on it.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 設計 | 起動時設定の読み込みと検証を設計する |
+| 実装 | 起動時設定の読み込みと検証を実装する |
+| レビュー | 起動時設定の処理をレビューする |
+
 ## Responsibility
 
 Establish one startup boundary that turns raw startup-provided configuration into validated application configuration.
